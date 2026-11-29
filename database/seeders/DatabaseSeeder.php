@@ -250,5 +250,7 @@ Staff: device clinic and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
